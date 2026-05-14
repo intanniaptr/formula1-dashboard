@@ -12,3 +12,7 @@ A Formula 1 themed website developed using HTML, CSS, and JavaScript.
 - HTML
 - CSS
 - JavaScript
+
+## Preview
+
+![Preview](preview.png)
